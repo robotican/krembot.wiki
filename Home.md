@@ -8,7 +8,7 @@ For detailed information, please follow these links:
 
 [Installation](Installation)
 
-[Getting started](Getting_started)
+[Getting started](Getting-started)
 
 
 [Problem Solving](Problem_solving)
