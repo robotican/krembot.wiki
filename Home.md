@@ -6,7 +6,7 @@ Each client gets his own account. Under that account grouped together one or mor
 
 For detailed information, please follow these links:
 
-[Installation](Installation.md)
+[Installation](Installation)
 
 [Getting started](Getting_started.md)
 
