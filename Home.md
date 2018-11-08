@@ -8,9 +8,9 @@ For detailed information, please follow these links:
 
 [Installation](Installation)
 
-[Getting started](Getting_started.md)
+[Getting started](Getting_started)
 
 
-[Problem Solving](Problem_Solving.md)
+[Problem Solving](Problem_solving)
 
 
