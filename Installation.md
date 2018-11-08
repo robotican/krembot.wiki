@@ -1,6 +1,6 @@
 # Installation
 
-These instructions are compatible with Ubuntu 14.04 and 16.04.
+These instructions are compatible with Ubuntu 14.04 and 16.04. It is recommended to install both the cli and the dev ide. 
 
 ## Particle-cli
 
