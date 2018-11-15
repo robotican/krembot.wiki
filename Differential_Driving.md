@@ -32,3 +32,7 @@ krembot.Base.stop();
 ```
 
 * if the krembot does not go in a straight line when the command contains only linear speed, the wheels may need calibration. please refer to the [wheels calibration page](https://github.com/robotican/krembot/tree/master/Calibration/Wheels) for more information.
+  
+  
+[API](api)  
+[Home](home)
