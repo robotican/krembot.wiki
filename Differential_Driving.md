@@ -33,6 +33,8 @@ krembot.Base.stop();
 
 * if the krembot does not go in a straight line when the command contains only linear speed, the wheels may need calibration. please refer to the [wheels calibration page](https://github.com/robotican/krembot/tree/master/Calibration/Wheels) for more information.
   
+code example can be found in the [Stop By Distance](https://github.com/robotican/krembot/blob/master/Examples/StopByDistance.ino#L74) demo. 
+
   
 [API](api)  
 [Home](home)
