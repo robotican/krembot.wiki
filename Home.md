@@ -11,6 +11,6 @@ For detailed information, please follow these links:
 [Getting started](Getting-started)
 
 
-[Problem Solving](Problem_solving)
+[Problem Solving](Problem-solving)
 
 
