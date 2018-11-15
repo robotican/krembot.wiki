@@ -52,7 +52,8 @@ if (results.isAnyPressed())
 
 ```
   
-  
+code example can be found in [Leds By Bumpers](https://github.com/robotican/krembot/blob/master/Examples/LedsByBumpers.ino#L56) example.  
+
 [API](api)  
 [Home](home)
 
