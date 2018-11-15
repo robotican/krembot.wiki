@@ -11,7 +11,7 @@ To check if the robot is in charging state:
 bool isCharging();
 ```
 
-code example can be found in the [publisher](publisher) demo. 
+code example can be found in the [publisher](https://github.com/robotican/krembot/blob/master/Examples/Publish.ino#L64) demo. 
 
 [API](api)  
 [Home](home)
