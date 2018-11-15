@@ -12,7 +12,7 @@ For detailed information, please follow these links:
 
 [Problem Solving](Problem-solving)
 
-[API](Api)
+[API](API)
 
 [Demos](demos)
 
