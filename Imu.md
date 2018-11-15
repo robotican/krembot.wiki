@@ -29,7 +29,14 @@ struct ImuData
 ```
 
 * The yaw values are relative to the krembot's orientation when it was turned on (and not relative to north).
-  
+
+code example:    
+``` c++
+ImuData data = krembot.Imu.read();
+Serial.print("Yaw: "); Serial.println(data.yaw);
+	
+```
+
   
 [API](api)  
 [Home](home)
