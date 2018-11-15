@@ -4,6 +4,7 @@ KREMEBOt sense the world through 8 color sensors, which are able to read RGB val
 proximity (distance) from sensor, and ambient value.
 
 The sensor instances are named by the physical location on the KREMEBOt (8 directions):
+
 **RgbaFront**  
 **RgbaFrontRight**  
 **RgbaRight**  
