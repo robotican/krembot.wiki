@@ -66,3 +66,6 @@ enum Colors
 ```
 If you want, you can modify the readColor() function to support more colors and then add them to this enum.
 
+  
+[API](api)  
+[Home](home)
