@@ -10,7 +10,10 @@ For detailed information, please follow these links:
 
 [Getting started](Getting-started)
 
-
 [Problem Solving](Problem-solving)
+
+[API](Api)
+
+[Demos](demos)
 
 
