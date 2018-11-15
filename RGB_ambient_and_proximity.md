@@ -66,7 +66,7 @@ enum Colors
 ```
 If you want, you can modify the readColor() function to support more colors and then add them to this enum.
 
-code example can be found in the [chameleon](https://github.com/robotican/krembot/blob/master/Examples/Chameleon.ino#L53) and the [Stop by Distance](https://github.com/robotican/krembot/blob/master/Examples/StopByDistance.ino#L66) demo. 
+code example can be found in the [chameleon](https://github.com/robotican/krembot/blob/master/Examples/Chameleon.ino#L53) and [Stop by Distance](https://github.com/robotican/krembot/blob/master/Examples/StopByDistance.ino#L66) demos. 
   
 [API](api)  
 [Home](home)
