@@ -7,3 +7,4 @@ KREMEBOt capabilities includes:
 5. [RGB, ambient and proximity sensors](RGB_ambient_and_proximity)  
 6. [RGB leds](RGB_leds)  
 
+[Home](home)
