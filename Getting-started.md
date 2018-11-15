@@ -35,6 +35,7 @@ For example:
 
 # More important things you need to know:
 * **Do not** use delay() or long for or while loops. use Timers (e.g. SandTimer or Timer classes) insted.
+* V1 and V2 are now using the same API. the krembot detects it's version automatically in the setup function.
 * Turn on the krembot only on flat surface.
 * If the battery goes below 20% it can cause unknown behavior.   
 * before using any krembot it is **highly recommended** to flash an empty sketch to it, to prevent any unpredicted movement (from previously flashed sketches).  
