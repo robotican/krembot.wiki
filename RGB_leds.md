@@ -14,6 +14,7 @@ For example, to set the robot color to blue:
 krembot.Led.write(0,0,255);
 ```
   
+code example can be found in [Subscriber](https://github.com/robotican/krembot/blob/master/Examples/Subscriber.ino#L78) demo.  
   
 [API](api)  
 [Home](home)
