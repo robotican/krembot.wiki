@@ -13,3 +13,7 @@ For example, to set the robot color to blue:
 ```c++
 krembot.Led.write(0,0,255);
 ```
+  
+  
+[API](api)  
+[Home](home)
