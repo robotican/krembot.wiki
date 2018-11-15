@@ -40,3 +40,6 @@ For example:
 * If the battery goes below 20% it can cause unknown behavior.   
 * before using any krembot it is **highly recommended** to flash an empty sketch to it, to prevent any unpredicted movement (from previously flashed sketches).  
 * when charging your krembot, turn off the krembot for faster charging.
+
+  
+[Home](home)
