@@ -11,3 +11,4 @@
     $ particle device doctor
 ```
 and follow the instructions.
+* please note that if you reset the eeprom memory during the process you may need to calibrate the wheels (V1 & V2) and the bumpers (V1 only) again.
