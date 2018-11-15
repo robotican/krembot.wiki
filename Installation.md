@@ -23,3 +23,4 @@ Open the ~/krembot/kermbot project folder:
 
 File -> Add Project Folder ->/krembot/Krembot/src
 
+[Home](home)
