@@ -5,8 +5,8 @@ krembot API was designed to be as simple and easy to use as possible. The most b
 
 1. krembot header file (krembot.h)
 2. Single krembot object instance
-3. krembot's setup() function
-4. krembot's loop() function
+3. krembot's `setup()` function
+4. krembot's `loop()` function
 
 See example [here](https://github.com/robotican/krembot/blob/master/Krembot/src/krembot_main.ino)
 
@@ -34,7 +34,7 @@ For example:
     $ ./flash_multi.sh group_all.txt ../krembot/photon_0.6.2_firmware_1499256083785.bin
 
 # More important things you need to know:
-* **Do not** use delay() or long for or while loops. use Timers (e.g. SandTimer or Timer classes) insted.
+* **Do not** use `delay()` or long for or while loops. use Timers (e.g. SandTimer or Timer classes) insted.
 * V1 and V2 are now using the same API. the krembot detects it's version automatically in the setup function.
 * Turn on the krembot only on flat surface.
 * If the battery goes below 20% it can cause unknown behavior.   
