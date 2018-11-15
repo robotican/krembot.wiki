@@ -10,3 +10,7 @@ To check if the robot is in charging state:
 ```c++
 bool isCharging();
 ```
+
+
+[API](api)  
+[Home](home)
