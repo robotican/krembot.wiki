@@ -46,5 +46,5 @@ void ChangeLedsForBattery(String topic, String data)
 }
 ```
 
-[API](api)  
+[Demos](demos)  
 [Home](home)
