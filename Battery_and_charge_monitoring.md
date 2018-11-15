@@ -11,6 +11,7 @@ To check if the robot is in charging state:
 bool isCharging();
 ```
 
+code example can be found in the [subscriber](Subscriber) demo. 
 
 [API](api)  
 [Home](home)
