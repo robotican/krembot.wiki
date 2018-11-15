@@ -44,5 +44,5 @@ void loop()
 }
 ```
 
-[API](api)  
+[Demos](demos)  
 [Home](home)
