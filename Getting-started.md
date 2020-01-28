@@ -26,6 +26,9 @@ If you want to compile and upload your code there are few steps:
 * update project.properties file accordingly.
 * launch the command palette from particle welcome screen and clean choose: Particle: clean application & DeviceOs
 
+## flash multiple krembots
+please refer [Scripts](https://github.com/robotican/krembot/tree/master/Scripts) for more information.
+
 # More important things you need to know:
 * **Do not** use `delay()` or long for or while loops. use Timers (e.g. SandTimer or Timer classes) insted.
 * V1 and V2 are now using the same API. the krembot detects it's version automatically in the setup function.
