@@ -10,28 +10,15 @@ krembot API was designed to be as simple and easy to use as possible. The most b
 
 See example [here](https://github.com/robotican/krembot/blob/master/Krembot/src/krembot_main.ino)
 
-## Compiling ang flashing code for krembot
+## Compiling and flashing code for krembot
 
-Use the particle-dev to select the target krembot and compile and flash using the cloud.
+Use the particle-workbench to select the target krembot and compile and flash locally using the cloud.
 
 See:
 
-[Compiling](https://docs.particle.io/guide/tools-and-features/dev/#compiling-code)
+[Cloud](https://docs.particle.io/tutorials/developer-tools/workbench/#cloud-build-and-flash)
 
-[Flashing](https://docs.particle.io/guide/tools-and-features/dev/#flashing-device)
-
-# Flashing multiple krembots
-
-Compile your code in particle-dev (without flashing). This step will create a compiled bin file inside krembot project folder.
-
-Create a group file with the names of all the krembots you want to flash (each name in a new line).
-
-    $ cd ~/krembot/Scripts/
-    $ ./flash_multi.sh <group file path> <bin file path>
-
-For example:
-
-    $ ./flash_multi.sh group_all.txt ../krembot/photon_0.6.2_firmware_1499256083785.bin
+[Local](https://docs.particle.io/tutorials/developer-tools/workbench/#local-build-and-flash)
 
 # More important things you need to know:
 * **Do not** use `delay()` or long for or while loops. use Timers (e.g. SandTimer or Timer classes) insted.
