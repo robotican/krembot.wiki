@@ -8,7 +8,7 @@ krembot API was designed to be as simple and easy to use as possible. The most b
 3. krembot's `setup()` function
 4. krembot's `loop()` function
 
-See example [here](https://github.com/robotican/krembot/blob/master/Krembot/src/krembot_main.ino)
+See example [here](https://github.com/robotican/krembot/blob/master/Examples/krembot_main.ino)
 
 ## Compiling and flashing code for krembot
 
